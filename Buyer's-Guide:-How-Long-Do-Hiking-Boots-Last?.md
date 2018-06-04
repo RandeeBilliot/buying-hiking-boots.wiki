@@ -1,6 +1,5 @@
 <p style="text-align: justify;">Merrell, Zamberlan, Salomon, and Timberland, are a few famous brands to offer quality shoes, boots, apparel, and more. But did you know that all of these do not last long? More importantly, if it is your favorite hiking boots.</p>
 <p style="text-align: justify;">When was the last time you changed your old hiking boots with a new one? Probably not too long ago, especially when you are an adventure junky.&nbsp;</p>
-<p style="text-align: center;"><a href="/brandonbaker/go/gallery/item/159595613"><img src="http://images.onesite.com/medicalmingle.com/user/brandonbaker/4b0d24673e0a1621eb42d7f9b4040cb2.png?v=189600" width="400" /></a></p>
 <p style="text-align: justify;">But how long does a pair of hiking boots last? And how can you prevent your favorite boots from suffering flapping soles, soggy feet, and dreadful toe-hole? To&nbsp;<a href="http://www.nytimes.com/2015/05/17/magazine/is-it-wrong-to-let-children-do-extreme-sports.html" target="_blank" title="get information">get information</a>, this post has condensed all the experts&rsquo; reviews and guides that will make your hiking boots last longer. &nbsp;</p>
 <p style="text-align: justify;"><b>The Shelf-Life of Your Favorite Hiking Boots</b></p>
 <p style="text-align: justify;">The shelf-life of your boots can be determined from the following conditions:</p>
